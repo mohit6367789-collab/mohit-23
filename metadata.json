@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Digital",
+  "description": "Product engineering, cloud architecture, and client workspace platform for high-reliability software teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
